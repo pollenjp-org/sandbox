@@ -1,3 +1,7 @@
+[settings]
+lockfile = true
+minimum_release_age = "7d"
+
 [tools]
 gcloud = "554.0.0"
 terraform = "1.14.4"

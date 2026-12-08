@@ -1,3 +1,7 @@
+[settings]
+lockfile = true
+minimum_release_age = "7d"
+
 [tools]
 uv = "0.13.5"
 

@@ -4,6 +4,10 @@
 #   mise install      # [tools] に書かれたツール (Node.js / pnpm) を導入
 #   mise run <task>   # タスク実行 (例: mise run build)
 
+[settings]
+lockfile = true
+minimum_release_age = "7d"
+
 [tools]
 node = "22"
 # package.json の packageManager と同じ版にする

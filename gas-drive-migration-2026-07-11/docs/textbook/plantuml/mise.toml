@@ -9,6 +9,10 @@
 # 依存パッケージ (日本語ラベルの描画に必要):
 #   sudo apt install graphviz fonts-noto-cjk
 
+[settings]
+lockfile = true
+minimum_release_age = "7d"
+
 [tools]
 java = "25"
 

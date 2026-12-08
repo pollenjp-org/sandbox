@@ -1,3 +1,7 @@
+[settings]
+lockfile = true
+minimum_release_age = "7d"
+
 [tools]
 cargo-binstall = "1.14.2"
 "cargo:rhai" = "1.22.2"

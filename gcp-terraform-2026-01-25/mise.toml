@@ -1,3 +1,7 @@
+[settings]
+lockfile = true
+minimum_release_age = "7d"
+
 [tools]
 "aqua:hashicorp/terraform" = "1.14.3"
 gcloud = "553.0.0"
